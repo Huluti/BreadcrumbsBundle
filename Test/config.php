@@ -9,7 +9,7 @@ return static function (ContainerConfigurator $container): void {
         'secret' => 'secret',
         'test' => true,
         'router' => [
-            'resource' => null,
+            'resource' => __DIR__.'/routes.php',
         ],
     ]);
 
